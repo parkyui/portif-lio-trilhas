@@ -34,7 +34,7 @@ Apresentar minhas habilidades, conhecimentos técnicos e projetos desenvolvidos,
 
 🌐 Link do portfólio publicado
 
-[Clique aqui para acessar](https://github.com/parkyui/portif-lio-trilhas)
+[Clique aqui para acessar](https://parkyui.github.io/portif-lio-trilhas/)
 
 👤 Autor
 
